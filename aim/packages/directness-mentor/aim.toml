@@ -1,0 +1,22 @@
+[package]
+name = "directness-mentor"
+version = "0.1.0"
+description = "직설 톤 + 트랜지션 질문 차단 페르소나 (한국어). Claude / Codex 글로벌 memory에 주입."
+authors = ["gray"]
+tags = ["persona", "korean", "communication-style"]
+traits = ["direct", "no-hedging", "autonomous-progression", "concise"]
+targets = ["claude", "codex"]
+
+[[install]]
+op = "memory-append"
+target = "claude"
+scope = "global"
+source = "memory/directness.md"
+section = "## Persona — Directness"
+
+[[install]]
+op = "memory-append"
+target = "codex"
+scope = "global"
+source = "memory/directness.md"
+section = "## Persona — Directness"

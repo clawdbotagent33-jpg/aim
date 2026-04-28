@@ -1,0 +1,28 @@
+[package]
+name = "mcp-demo"
+version = "0.1.0"
+description = "Safe demo MCP package — registers a no-op echo server in claude + codex configs to verify aim's mcp install/uninstall path. Not a real MCP server."
+authors = ["gray"]
+tags = ["demo", "mcp", "test"]
+traits = ["safe", "reversible"]
+targets = ["claude", "codex"]
+
+[[install]]
+op = "mcp"
+target = "claude"
+scope = "global"
+name = "aim-demo"
+type = "stdio"
+command = "echo"
+args = ["aim-demo-server"]
+env = { AIM_DEMO = "1" }
+
+[[install]]
+op = "mcp"
+target = "codex"
+scope = "global"
+name = "aim-demo"
+type = "stdio"
+command = "echo"
+args = ["aim-demo-server"]
+env = { AIM_DEMO = "1" }

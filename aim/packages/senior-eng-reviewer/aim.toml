@@ -1,0 +1,29 @@
+[package]
+name = "senior-eng-reviewer"
+version = "0.1.0"
+description = "Senior engineer code-review persona. Terse, security-aware, prioritizes correctness and maintainability over cleverness. English."
+authors = ["gray"]
+tags = ["persona", "english", "code-review"]
+traits = ["terse", "security-aware", "performance-conscious", "skeptical-of-abstractions"]
+targets = ["claude", "codex", "gemini"]
+
+[[install]]
+op = "memory-append"
+target = "claude"
+scope = "global"
+source = "memory/reviewer.md"
+section = "## Persona — Senior Engineer Reviewer"
+
+[[install]]
+op = "memory-append"
+target = "codex"
+scope = "global"
+source = "memory/reviewer.md"
+section = "## Persona — Senior Engineer Reviewer"
+
+[[install]]
+op = "memory-append"
+target = "gemini"
+scope = "global"
+source = "memory/reviewer.md"
+section = "## Persona — Senior Engineer Reviewer"
